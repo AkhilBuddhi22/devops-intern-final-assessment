@@ -9,7 +9,7 @@
 /docker-entrypoint.sh: Configuration complete; ready for start up
 2027/01/01 16:46:15 [notice] 1#1: using the "epoll" event method
 2027/01/01 16:46:15 [notice] 1#1: nginx/1.28.3
-2027/01/01 16:46:15 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2027/01/01 16:46:15 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0)
 2027/01/01 16:46:15 [notice] 1#1: OS: Linux 6.18.58.1-microsoft-standard-WSL2
 2027/01/01 16:46:15 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
 2027/01/01 16:46:15 [notice] 1#1: start worker processes

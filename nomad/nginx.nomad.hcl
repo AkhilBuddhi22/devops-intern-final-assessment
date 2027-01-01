@@ -17,7 +17,8 @@ job "nginx-assessment" {
   }
 
   group "web" {
-    count = 1
+    count          = 1
+    shutdown_delay = "5s"
 
     network {
       port "http" {
@@ -28,8 +29,8 @@ job "nginx-assessment" {
 
     service {
       provider = "nomad"
-      name = "nginx-assessment"
-      port = "http"
+      name     = "nginx-assessment"
+      port     = "http"
 
       check {
         name     = "http-health"
@@ -53,7 +54,7 @@ job "nginx-assessment" {
           type = "fluentd"
           config {
             fluentd-address = "127.0.0.1:24224"
-            tag                = "nomad.nginx"
+            tag             = "nomad.nginx"
           }
         }
       }
