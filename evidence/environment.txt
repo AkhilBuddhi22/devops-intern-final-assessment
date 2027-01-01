@@ -1,0 +1,40 @@
+=== Environment Verification ===
+Fri Jan  1 16:47:39 UTC 2027
+
+Client: Docker Engine - Community
+ Version:           29.10.2
+ API version:       1.57
+ Go version:        go1.27.5
+ Git commit:        57d3ebd
+ Built:             Thu Dec 10 20:28:22 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Docker Desktop 4.103.0 (249122)
+ Engine:
+  Version:          29.10.2
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.5
+  Git commit:       d47b472
+  Built:            Thu Dec 10 20:26:38 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+Docker Compose version v5.8.1
+
+Nomad v2.1.1
+BuildDate 2026-10-29T14:48:23Z
+Revision d0f21042997689c7690421ede8849be694e2ce46
+
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       771Mi       2.2Gi        49Mi       1.0Gi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi

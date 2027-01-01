@@ -1,0 +1,86 @@
+name: CI - Build and publish NGINX image
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  validate-build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Validate required files
+        run: |
+          test -s Dockerfile
+          test -s index.html
+          test -s nomad/nginx.nomad.hcl
+          test -s .gitignore
+          ! grep -R --exclude-dir=.github --exclude-dir=.git -E 'api_key|password[[:space:]]*=' --include='*.yml' --include='*.hcl' .
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build image for this commit
+        run: |
+          docker build             --build-arg BUILD_ID="${GITHUB_SHA}"             --build-arg ASSESSMENT_DATE=2026-10-29             --build-arg "DISPLAY_NAME=Akhil Buddhi"             --tag nginx-assessment:test .
+
+      - name: Smoke test built image
+        run: |
+          set -euo pipefail
+          docker run -d --rm --name nginx-assessment-test -p 127.0.0.1:18080:80 nginx-assessment:test
+          trap 'docker stop nginx-assessment-test >/dev/null 2>&1 || true' EXIT
+          for i in $(seq 1 20); do
+            if curl --fail --silent http://127.0.0.1:18080/ > /tmp/page.html; then break; fi
+            sleep 1
+          done
+          grep -F 'Akhil Buddhi' /tmp/page.html
+          grep -F '2026-10-29' /tmp/page.html
+          grep -F "${GITHUB_SHA}" /tmp/page.html
+
+  publish:
+    if: github.event_name != 'pull_request'
+    needs: validate-build-test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set lowercase image name
+        id: image
+        run: echo "name=$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push immutable commit image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          build-args: |
+            BUILD_ID=${{ github.sha }}
+            ASSESSMENT_DATE=2026-10-29
+            DISPLAY_NAME=Akhil Buddhi
+          tags: |
+            ghcr.io/${{ steps.image.outputs.name }}:${{ github.sha }}
+            ghcr.io/${{ steps.image.outputs.name }}:latest

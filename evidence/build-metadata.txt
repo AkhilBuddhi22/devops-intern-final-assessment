@@ -1,0 +1,3 @@
+      <dt>Candidate</dt><dd>Akhil Buddhi</dd>
+      <dt>Assessment date</dt><dd>2026-10-29</dd>
+      <dt>Build identifier</dt><dd><code>local-v1</code></dd>

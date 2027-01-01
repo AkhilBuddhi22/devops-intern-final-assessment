@@ -1,0 +1,33 @@
+services:
+  loki:
+    image: grafana/loki:3.5.0
+    command: -config.file=/etc/loki/local-config.yaml
+    ports:
+      - "127.0.0.1:3100:3100"
+    networks: [observability]
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: change-me-local-only
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    depends_on: [loki]
+    networks: [observability]
+
+  fluent-bit:
+    image: cr.fluentbit.io/fluent/fluent-bit:4.0
+    command: ["/fluent-bit/bin/fluent-bit", "-c", "/fluent-bit/etc/fluent-bit.conf"]
+    ports:
+      - "127.0.0.1:24224:24224"
+    volumes:
+      - ./fluent-bit.conf:/fluent-bit/etc/fluent-bit.conf:ro
+      - ./parsers.conf:/fluent-bit/etc/parsers.conf:ro
+    depends_on: [loki]
+    networks: [observability]
+
+networks:
+  observability:
+    name: assessment-observability

@@ -1,0 +1,1 @@
+Image ID: sha256:7cd20d2ed49080bb73ea73969d3655a2d75a63d2302cab1bbf0f2c498cea4f1f | Size: 92512879 bytes | Labels: {"maintainer":"NGINX Docker Maintainers <docker-maint@nginx.com>","org.opencontainers.image.description":"Static NGINX app deployed with Nomad","org.opencontainers.image.revision":"local-v1","org.opencontainers.image.title":"DevOps Intern NGINX Assessment"}

@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: nginx/1.28.3
+Date: Fri, 01 Jan 2027 16:47:34 GMT
+Content-Type: text/html
+Content-Length: 1454
+Last-Modified: Fri, 01 Jan 2027 16:46:00 GMT
+Connection: keep-alive
+ETag: "6b37d848-5ae"
+Accept-Ranges: bytes
+
