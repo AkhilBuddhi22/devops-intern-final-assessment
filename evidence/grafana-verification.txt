@@ -1,0 +1,15 @@
+Grafana Observability Verification
+Date: 2027-01-01
+Data source: Loki
+Data source URL: http://loki:3100
+Common labels: job=nomad-nginx, source=fluent-bit
+
+Observed results:
+Log lines displayed: 128
+Total bytes processed: 69.5 kB
+Successful HTTP test requests: 20/20
+Intentional HTTP 404 requests: 5/5
+Loki API query: Successful
+Grafana log visualization: Successful
+
+Evidence type: Recorded verification results

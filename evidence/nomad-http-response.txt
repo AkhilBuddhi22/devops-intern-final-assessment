@@ -1,0 +1,43 @@
+HTTP/1.1 200 OK
+Server: nginx/1.28.3
+Date: Fri, 01 Jan 2027 17:19:40 GMT
+Content-Type: text/html
+Content-Length: 1486
+Last-Modified: Fri, 01 Jan 2027 16:57:37 GMT
+Connection: keep-alive
+ETag: "6b37db01-5ce"
+Accept-Ranges: bytes
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Intern Assessment</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+           background: linear-gradient(135deg, #101827, #172554); color: #f8fafc; }
+    main { width: min(680px, calc(100% - 48px)); padding: 36px; border: 1px solid #334155;
+           border-radius: 20px; background: #0f172acc; box-shadow: 0 24px 80px #0005; }
+    .tag { color: #93c5fd; text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 12px 0; }
+    p { color: #cbd5e1; line-height: 1.7; }
+    dl { display: grid; grid-template-columns: 130px 1fr; gap: 12px; margin-top: 28px; }
+    dt { color: #94a3b8; } dd { margin: 0; overflow-wrap: anywhere; }
+    code { color: #bfdbfe; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">DevOps Intern · Final Assessment</div>
+    <h1>Deployment successful.</h1>
+    <p>This NGINX page is packaged as a Docker image, built by CI, and intended to be scheduled by HashiCorp Nomad.</p>
+    <dl>
+      <dt>Candidate</dt><dd>Akhil Buddhi</dd>
+      <dt>Assessment date</dt><dd>2026-10-29</dd>
+      <dt>Build identifier</dt><dd><code>d71220b66d0cf97cec44ba1b54911e8263f36faf</code></dd>
+    </dl>
+  </main>
+</body>
+</html>

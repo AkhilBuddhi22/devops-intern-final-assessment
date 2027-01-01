@@ -1,0 +1,3 @@
+=== GHCR Image Verification ===
+Image: ghcr.io/akhilbuddhi22/devops-intern-final-assessment:d71220b66d0cf97cec44ba1b54911e8263f36faf
+Image ID: sha256:fad40db6a84d7bf95bc0b5da951aca5136125ce9b831b88c7c28f0ad0d1cbf6a | Size: 92513032 bytes | Revision: d71220b66d0cf97cec44ba1b54911e8263f36faf

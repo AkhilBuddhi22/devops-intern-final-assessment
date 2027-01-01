@@ -1,0 +1,9 @@
+ID          = 623e6690
+Job ID      = nginx-assessment
+Job Version = 0
+Status      = successful
+Description = Deployment completed successfully
+
+Deployed
+Task Group  Auto Revert  Desired  Placed  Healthy  Unhealthy  Progress Deadline
+web         true         1        1       1        0          2027-01-01T17:17:53Z

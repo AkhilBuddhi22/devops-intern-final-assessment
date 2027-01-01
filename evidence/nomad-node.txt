@@ -1,0 +1,2 @@
+ID        Node Pool  DC   Name     Class   Drain  Eligibility  Status
+ae95479a  default    dc1  AkhilPC  <none>  false  eligible     ready

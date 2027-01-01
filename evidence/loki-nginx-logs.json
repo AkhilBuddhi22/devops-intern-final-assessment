@@ -1,0 +1,300 @@
+{
+    "status": "success",
+    "data": {
+        "resultType": "streams",
+        "result": [
+            {
+                "stream": {
+                    "detected_level": "unknown",
+                    "job": "nomad-nginx",
+                    "service_name": "nomad-nginx",
+                    "source": "fluent-bit"
+                },
+                "values": [
+                    [
+                        "1798823663000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:23 +0000] \\\"GET / HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"Nomad/2.1.1 (+https://developer.hashicorp.com/nomad/; go1.27.3)\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:14 +0000] \\\"GET /missing-page-5 HTTP/1.1\\\" 404 153 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:14 +0000] \\\"GET /missing-page-4 HTTP/1.1\\\" 404 153 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:14 +0000] \\\"GET /missing-page-3 HTTP/1.1\\\" 404 153 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:14 +0000] \\\"GET /missing-page-2 HTTP/1.1\\\" 404 153 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:14 +0000] \\\"GET /missing-page-1 HTTP/1.1\\\" 404 153 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823653000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:13 +0000] \\\"GET / HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"Nomad/2.1.1 (+https://developer.hashicorp.com/nomad/; go1.27.3)\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=5 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=19 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=3 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=4 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=12 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=15 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=20 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=9 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=16 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=13 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=10 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=6 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=11 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=7 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=18 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=14 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=17 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823649000000000",
+                        "{\"source\":\"stdout\",\"log\":\"172.17.0.1 - - [01/Jan/2027:17:14:09 +0000] \\\"GET /?request=8 HTTP/1.1\\\" 200 1486 \\\"-\\\" \\\"curl/8.5.0\\\" \\\"-\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ]
+                ]
+            },
+            {
+                "stream": {
+                    "detected_level": "error",
+                    "job": "nomad-nginx",
+                    "service_name": "nomad-nginx",
+                    "source": "fluent-bit"
+                },
+                "values": [
+                    [
+                        "1798823654000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stderr\",\"log\":\"2027/01/01 17:14:14 [error] 29#29: *28 open() \\\"/usr/share/nginx/html/missing-page-5\\\" failed (2: No such file or directory), client: 172.17.0.1, server: localhost, request: \\\"GET /missing-page-5 HTTP/1.1\\\", host: \\\"localhost:8080\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"source\":\"stderr\",\"log\":\"2027/01/01 17:14:14 [error] 29#29: *27 open() \\\"/usr/share/nginx/html/missing-page-4\\\" failed (2: No such file or directory), client: 172.17.0.1, server: localhost, request: \\\"GET /missing-page-4 HTTP/1.1\\\", host: \\\"localhost:8080\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"source\":\"stderr\",\"log\":\"2027/01/01 17:14:14 [error] 29#29: *26 open() \\\"/usr/share/nginx/html/missing-page-3\\\" failed (2: No such file or directory), client: 172.17.0.1, server: localhost, request: \\\"GET /missing-page-3 HTTP/1.1\\\", host: \\\"localhost:8080\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\",\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stderr\",\"log\":\"2027/01/01 17:14:14 [error] 29#29: *25 open() \\\"/usr/share/nginx/html/missing-page-2\\\" failed (2: No such file or directory), client: 172.17.0.1, server: localhost, request: \\\"GET /missing-page-2 HTTP/1.1\\\", host: \\\"localhost:8080\\\"\"}"
+                    ],
+                    [
+                        "1798823654000000000",
+                        "{\"container_name\":\"/nginx-6d356bcc-2f23-fc46-6246-0bdcc383ae93\",\"source\":\"stderr\",\"log\":\"2027/01/01 17:14:14 [error] 29#29: *24 open() \\\"/usr/share/nginx/html/missing-page-1\\\" failed (2: No such file or directory), client: 172.17.0.1, server: localhost, request: \\\"GET /missing-page-1 HTTP/1.1\\\", host: \\\"localhost:8080\\\"\",\"container_id\":\"8b61358398ad7d4ce3e33c564d0f1e1bdae4eaa9142f4df7fb1ba15d967a3b78\"}"
+                    ]
+                ]
+            }
+        ],
+        "stats": {
+            "summary": {
+                "bytesProcessedPerSecond": 519691,
+                "linesProcessedPerSecond": 1768,
+                "totalBytesProcessed": 18508,
+                "totalLinesProcessed": 63,
+                "execTime": 0.035613,
+                "queueTime": 0.000812,
+                "subqueries": 0,
+                "totalEntriesReturned": 30,
+                "splits": 1,
+                "shards": 1,
+                "totalPostFilterLines": 42,
+                "totalStructuredMetadataBytesProcessed": 504
+            },
+            "querier": {
+                "store": {
+                    "totalChunksRef": 0,
+                    "totalChunksDownloaded": 0,
+                    "chunksDownloadTime": 0,
+                    "queryReferencedStructuredMetadata": false,
+                    "chunk": {
+                        "headChunkBytes": 0,
+                        "headChunkLines": 0,
+                        "decompressedBytes": 0,
+                        "decompressedLines": 0,
+                        "compressedBytes": 0,
+                        "totalDuplicates": 0,
+                        "postFilterLines": 0,
+                        "headChunkStructuredMetadataBytes": 0,
+                        "decompressedStructuredMetadataBytes": 0
+                    },
+                    "chunkRefsFetchTime": 0,
+                    "congestionControlLatency": 0,
+                    "pipelineWrapperFilteredLines": 0
+                }
+            },
+            "ingester": {
+                "totalReached": 1,
+                "totalChunksMatched": 1,
+                "totalBatches": 1,
+                "totalLinesSent": 30,
+                "store": {
+                    "totalChunksRef": 0,
+                    "totalChunksDownloaded": 0,
+                    "chunksDownloadTime": 0,
+                    "queryReferencedStructuredMetadata": false,
+                    "chunk": {
+                        "headChunkBytes": 18508,
+                        "headChunkLines": 63,
+                        "decompressedBytes": 0,
+                        "decompressedLines": 0,
+                        "compressedBytes": 0,
+                        "totalDuplicates": 0,
+                        "postFilterLines": 42,
+                        "headChunkStructuredMetadataBytes": 504,
+                        "decompressedStructuredMetadataBytes": 0
+                    },
+                    "chunkRefsFetchTime": 294525,
+                    "congestionControlLatency": 0,
+                    "pipelineWrapperFilteredLines": 0
+                }
+            },
+            "cache": {
+                "chunk": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "index": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "result": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "statsResult": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "volumeResult": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "seriesResult": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "labelResult": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                },
+                "instantMetricResult": {
+                    "entriesFound": 0,
+                    "entriesRequested": 0,
+                    "entriesStored": 0,
+                    "bytesReceived": 0,
+                    "bytesSent": 0,
+                    "requests": 0,
+                    "downloadTime": 0,
+                    "queryLengthServed": 0
+                }
+            },
+            "index": {
+                "totalChunks": 0,
+                "postFilterChunks": 0,
+                "shardsDuration": 0,
+                "usedBloomFilters": false
+            }
+        }
+    }
+}

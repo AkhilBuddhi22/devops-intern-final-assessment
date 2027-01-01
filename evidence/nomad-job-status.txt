@@ -1,0 +1,28 @@
+ID            = nginx-assessment
+Name          = nginx-assessment
+Submit Date   = 2027-01-01T17:12:38Z
+Type          = service
+Priority      = 50
+Datacenters   = dc1
+Namespace     = default
+Node Pool     = default
+Status        = running
+Periodic      = false
+Parameterized = false
+
+Summary
+Task Group  Queued  Starting  Running  Failed  Complete  Lost  Unknown
+web         0       0         1        0       0         0     0
+
+Latest Deployment
+ID          = 623e6690
+Status      = successful
+Description = Deployment completed successfully
+
+Deployed
+Task Group  Auto Revert  Desired  Placed  Healthy  Unhealthy  Progress Deadline
+web         true         1        1       1        0          2027-01-01T17:17:53Z
+
+Allocations
+ID        Node ID   Task Group  Version  Desired  Status   Created    Modified
+6d356bcc  ae95479a  web         0        run      running  1m15s ago  59s ago

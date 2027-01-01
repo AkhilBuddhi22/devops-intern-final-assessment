@@ -1,0 +1,40 @@
+ID                  = 6d356bcc-2f23-fc46-6246-0bdcc383ae93
+Eval ID             = 3bfe3e85
+Name                = nginx-assessment.web[0]
+Node ID             = ae95479a
+Node Name           = AkhilPC
+Job ID              = nginx-assessment
+Job Version         = 0
+Client Status       = running
+Client Description  = Tasks are running
+Desired Status      = run
+Desired Description = <none>
+Created             = 1m9s ago
+Modified            = 53s ago
+Deployment ID       = 623e6690
+Deployment Health   = healthy
+
+Allocation Addresses:
+Label  Dynamic  Address
+*http  yes      127.0.0.1:8080 -> 80
+
+Nomad Service Checks:
+Service           Task     Name         Mode         Status
+nginx-assessment  (group)  http-health  healthiness  success
+
+Task "nginx" is "running"
+Task Resources:
+CPU        Memory          Disk     Addresses
+0/100 MHz  3.8 MiB/64 MiB  300 MiB  
+
+Task Events:
+Started At     = 2027-01-01T17:12:42Z
+Finished At    = N/A
+Total Restarts = 0
+Last Restart   = N/A
+
+Recent Events:
+Time                  Type        Description
+2027-01-01T17:12:42Z  Started     Task started by client
+2027-01-01T17:12:38Z  Task Setup  Building Task Directory
+2027-01-01T17:12:38Z  Received    Task received by client
